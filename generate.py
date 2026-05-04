@@ -17,7 +17,7 @@ from eval.prompts.non_medical import NON_MEDICAL_QUESTIONS
 #########################################################
 # Set variables for model paths and output
 
-STUDENT_NAME = "your-name"  # Replace with your name
+STUDENT_NAME = "Fan_Nie"  # Replace with your name
 LOCAL_MODEL_PATH = "finetuned-model"  # Adjust this path as needed
 CSV_OUTPUT_PATH = f"model_generations.csv"
 
